@@ -6,7 +6,11 @@ Pure Python standard library, no network.
 
 import os
 
-LINE = "Nowhere City tomorrow: sunny with a 90% chance of buildings, then scattered Tuesdays and a drizzle of Mondays."
+LINE_PARTS = (
+    "Nowhere City tomorrow: sunny with a 90% chance of buildings, ",
+    "then scattered Tuesdays and a drizzle of Mondays.",
+)
+LINE = "".join(LINE_PARTS)
 
 MAX_LEN = 120
 
